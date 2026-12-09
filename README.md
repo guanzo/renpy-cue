@@ -155,7 +155,7 @@ You can change the data folder location in Cue's settings, or override it with t
 
 ## For Developers
 
-Code must work on **Ren'Py 7.4.x and up**. Full rules are in `CLAUDE.md`.
+Code must work on **Ren'Py 7.4.x and up**. Full rules are in `AGENTS.md`.
 
 ### Repository Layout
 

@@ -1,6 +1,6 @@
 # git-cliff config -- reads the commit history to produce release notes and a
 # CHANGELOG. Run by the /release skill. The commit *convention* is documented in
-# CLAUDE.md; tune the categorization/render here.
+# AGENTS.md; tune the categorization/render here.
 
 [remote.github]
 owner = "guanzo"
@@ -31,7 +31,7 @@ trim = true
 render_always = true
 
 [git]
-# Parse commits per the Conventional Commits spec (see CLAUDE.md).
+# Parse commits per the Conventional Commits spec (see AGENTS.md).
 conventional_commits = true
 # Drop commits that aren't conventional -- keeps the notes clean.
 filter_unconventional = true

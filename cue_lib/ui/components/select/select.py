@@ -100,7 +100,7 @@ class CueSelect(_renpy_python.NoRollback):
         # type: () -> None
         r = _cue.overlay.active_input_rect
         # pyright doesn't pair select.py with select.pyi while analyzing the
-        # .py itself (CLAUDE.md), so Self@CueSelect and the .pyi's CueSelect
+        # .py itself (AGENTS.md), so Self@CueSelect and the .pyi's CueSelect
         # are distinct nominal types to it.
         _cue.overlay.active_dropdown = self  # pyright: ignore[reportAttributeAccessIssue]
         # The pin captures focus rects as floats; screen xpos/ypos/xsize treat

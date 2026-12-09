@@ -205,7 +205,7 @@ replacement. `bin/lint.sh` stays the single gate and still runs all of these:
 **The tool cannot enforce** (by design, out of scope):
 - `.rpy` constraints -- `style_group "cue"`, screen structural rules, the
   `<from N>` movie-channel ban, wrap rules. We don't parse `.rpy`; these stay
-  manual per CLAUDE.md.
+  manual per AGENTS.md.
 - **Runtime** py2 validity -- only a real interpreter boot (`py2_check.sh`)
   catches py2-invalid syntax the Python 3 `ast` can't.
 - Formatting and types -- different tools.
